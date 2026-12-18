@@ -1,17 +1,15 @@
 # Amirtheshwaran Navaneethakrishnan
 
-MS in Computer Science at UNC Charlotte, graduating May 2027.
+I've been messing with computers since I was 6, which eventually turned into studying Computer Science at UNC Charlotte (MS, graduating May 2027) and building software for a living.
 
-Previously worked on backend services and cloud infrastructure at Drata IT Solutions. Currently a graduate teaching assistant at UNC Charlotte.
+I've done backend and cloud infrastructure internships at Drata IT Solutions (Python APIs, GCP, GKE, Cloud SQL, Terraform, CI/CD), and right now I TA undergraduate web development (ITIS 3135). Most of my own projects end up being developer tools, applied AI experiments, systems tinkering, or games.
 
-I spend most of my free time building developer tools, experimenting with AI, and making games. Occasionally, I end up figuring out when to land on the Moon.
+### Things I've built
 
-### Selected work
+- [A11yForge](https://github.com/Amirtheshwaran/a11yforge) · Playwright + axe-core accessibility testing and browser-verified code fixes.
+- [Polaris Window](https://github.com/Amirtheshwaran/polaris-window) · 3D lunar landing site planner built on NASA LOLA elevation data and SPICE ephemerides. NASA Space Apps 2026 Global Nominee (2nd local, Mountain View).
+- [MonitorLink](https://github.com/Amirtheshwaran/MonitorLink) · Streams a Windows screen over LAN as a second monitor using DXGI capture and WebSockets.
+- [ZeroStutter](https://github.com/Amirtheshwaran/ZeroStutter) · Experimental Windows process scheduling and PresentMon frame-time analysis toolkit.
+- [Service](https://github.com/Amirtheshwaran/service) · First-person horror game I built in Unity.
 
-- [A11yForge](https://github.com/Amirtheshwaran/a11yforge) · Accessibility testing and automated code repair with browser-based verification.
-- [Polaris Window](https://github.com/Amirtheshwaran/polaris-window) · Lunar landing site analysis using NASA terrain and orbital data. NASA Space Apps 2026 Global Nominee.
-- [MonitorLink](https://github.com/Amirtheshwaran/MonitorLink) · Secondary display streaming between Windows machines.
-- [ZeroStutter](https://github.com/Amirtheshwaran/ZeroStutter) · Windows process scheduling and frame-time analysis.
-- [Service](https://github.com/Amirtheshwaran/service) · A first-person horror game built in Unity.
-
-[Portfolio](https://amirtheshwaran.github.io/) · [LinkedIn](https://www.linkedin.com/in/amirtheshn/)
+[Portfolio](https://amirtheshwaran.github.io/) · [Game dev](https://amirtheshwaran.github.io/gamedev/) · [LinkedIn](https://www.linkedin.com/in/amirtheshn/)
