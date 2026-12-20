@@ -4,6 +4,12 @@ I've been messing with computers since I was 6. I'm now pursuing my MS in Comput
 
 I've interned twice at Drata IT Solutions, working on Python APIs and cloud infrastructure. I currently TA undergraduate web development and spend most of my free time building developer tools, experimenting with AI, and making games.
 
+I'm looking for software engineering roles starting after I graduate.
+
+### Open source
+
+- [AnyPS5](https://github.com/boykopovar/AnyPS5) (64k+ stars) · Implemented the `mincore` system call in C++, following FreeBSD's version, with tests ([#5643](https://github.com/boykopovar/AnyPS5/pull/5643)). Fixed a crash in its contributor tools on Windows machines that don't use UTF-8 ([#1420](https://github.com/boykopovar/AnyPS5/pull/1420)).
+
 ### Things I've built
 
 - [A11yForge](https://github.com/Amirtheshwaran/a11yforge) · Finds accessibility issues, proposes code fixes, and verifies them through browser automation.
@@ -13,4 +19,4 @@ I've interned twice at Drata IT Solutions, working on Python APIs and cloud infr
 - [ZeroStutter](https://github.com/Amirtheshwaran/ZeroStutter) · Experiments with Windows process scheduling and measures frame pacing using PresentMon.
 - [Service](https://github.com/Amirtheshwaran/service) · A first-person horror game I built in Unity.
 
-[Portfolio](https://amirtheshwaran.github.io/) · [Game dev](https://amirtheshwaran.github.io/gamedev/) · [LinkedIn](https://www.linkedin.com/in/amirtheshn/)
+[Email](mailto:amirthesh14@gmail.com) · [Portfolio](https://amirtheshwaran.github.io/) · [Game dev](https://amirtheshwaran.github.io/gamedev/) · [LinkedIn](https://www.linkedin.com/in/amirtheshn/)
