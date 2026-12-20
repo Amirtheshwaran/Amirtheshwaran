@@ -12,7 +12,7 @@ I'm looking for new grad software engineering roles starting in 2027.
 
 ### Things I've built
 
-- [A11yForge](https://github.com/Amirtheshwaran/a11yforge) · Finds accessibility issues, proposes code fixes, and verifies them through browser automation.
+- [A11yForge](https://github.com/Amirtheshwaran/a11yforge) · Finds accessibility issues, proposes code fixes, and verifies them through browser automation. [Live demo](https://amirtheshwaran.github.io/a11yforge/console/).
 - [Polaris Window](https://github.com/Amirtheshwaran/polaris-window) · 3D lunar landing site planner using NASA elevation data and SPICE ephemerides. NASA Space Apps 2026 Global Nominee, 2nd place in Mountain View local nominations.
 - [AnonU](https://github.com/Amirtheshwaran/anonu-remake) · React Native and Firebase campus microblog with real-time feeds, nested comments, and expiring posts.
 - [MonitorLink](https://github.com/Amirtheshwaran/MonitorLink) · Turns a second Windows computer into a network-connected display using DXGI and WebSockets.
