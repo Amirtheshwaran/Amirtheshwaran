@@ -9,6 +9,7 @@ I'm looking for new grad software engineering roles starting in 2027.
 ### Open source
 
 - [AnyPS5](https://github.com/boykopovar/AnyPS5) (64k stars) · Implemented the `mincore` system call in C++, with tests ([#5643](https://github.com/boykopovar/AnyPS5/pull/5643)). Fixed a crash in its pull request checker on Windows machines that don't default to UTF-8 ([#1420](https://github.com/boykopovar/AnyPS5/pull/1420)).
+- [Project AIRI](https://github.com/moeru-ai/airi) (52k stars) · Added adjustable smoothing and head and eye movement strength to how its Live2D avatars follow the cursor, in TypeScript and Vue, with tests ([#3941](https://github.com/moeru-ai/airi/pull/3941)).
 
 ### Things I've built
 
